@@ -1,0 +1,949 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费短篇小说网站在线阅读_短篇故事免费在线阅读_无广告短篇小说站</title>
+<meta name="description" content="免费短篇小说网站在线阅读，汇聚都市、悬疑、言情、科幻短篇故事。无需注册，手机电脑随时畅读，每日更新精选短篇。">
+<meta name="keywords" content="免费短篇小说网站,在线阅读,短篇故事,免费阅读,在线书库">
+<meta name="author" content="阅言短篇书库">
+<meta name="theme-color" content="#12304a">
+<link rel="canonical" href="https://www.yueyan-duanpian.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "阅言短篇书库",
+  "alternateName": "免费短篇小说网站在线阅读",
+  "url": "https://www.yueyan-duanpian.example/",
+  "description": "免费短篇小说网站在线阅读，无注册、无弹窗，精选都市、悬疑、言情、科幻短篇故事。",
+  "inLanguage": "zh-CN",
+  "dateModified": "2026-12-03",
+  "publisher": {
+    "@type": "Organization",
+    "name": "阅言短篇书库",
+    "url": "https://www.yueyan-duanpian.example/"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#12304a;
+  --brand-2:#1c5d8c;
+  --accent:#d9822b;
+  --accent-soft:#fdf1e3;
+  --ink:#1a2430;
+  --ink-2:#4a5868;
+  --line:#dfe6ee;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(18,48,74,.10);
+  --maxw:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4vw,2.6rem);letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,2.6vw,1.8rem)}
+h3{font-size:1.1rem}
+p{margin:0 0 1em;color:var(--ink-2)}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.1rem}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:64px}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.15rem;color:var(--brand);
+  letter-spacing:.5px;text-decoration:none;flex:0 0 auto;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:34px;height:34px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:1rem;
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand);color:#fff;border:0;border-radius:9px;
+  padding:.5rem .8rem;font-size:.9rem;cursor:pointer;
+}
+.main-nav{margin-left:auto}
+.main-nav ul{list-style:none;display:flex;gap:1.3rem;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  color:var(--ink);font-size:.95rem;font-weight:600;padding:.35rem 0;
+  border-bottom:2px solid transparent;text-decoration:none;
+}
+.main-nav a:hover,.main-nav a:focus-visible{border-bottom-color:var(--accent);color:var(--brand)}
+
+/* Hero */
+.hero{
+  background:linear-gradient(160deg,#12304a 0%,#1c5d8c 58%,#2a7fae 100%);
+  color:#fff;padding:3.4rem 0 3.8rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -55% -10%;height:70%;
+  background:radial-gradient(ellipse at center,rgba(255,255,255,.16),transparent 65%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.hero h1{color:#fff;margin-bottom:.5em}
+.hero .lead{color:#dbe9f5;font-size:1.04rem;max-width:34em}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.4rem 0 1.8rem;padding:0;list-style:none}
+.hero-badges li{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.35rem .8rem;border-radius:999px;font-size:.85rem;color:#eaf4fb;
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.72rem 1.35rem;border-radius:10px;font-weight:700;
+  font-size:.95rem;cursor:pointer;border:0;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+  text-decoration:none;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 18px rgba(217,130,43,.35)}
+.btn-primary:hover{background:#c4721f}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.22)}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);
+  border-radius:18px;padding:1.3rem;backdrop-filter:blur(4px);
+}
+.hero-card h2{font-size:1rem;color:#fff;margin-bottom:.7rem}
+.hero-card ul{list-style:none;margin:0;padding:0;display:grid;gap:.6rem}
+.hero-card li{font-size:.9rem;color:#e3eef7;padding-left:1.1rem;position:relative}
+.hero-card li::before{
+  content:"";position:absolute;left:0;top:.55em;width:6px;height:6px;border-radius:50%;
+  background:var(--accent);
+}
+
+/* Sections */
+section{padding:3rem 0}
+.section-head{max-width:46em;margin-bottom:1.6rem}
+.section-head .eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:2px;font-weight:700;
+  color:var(--brand-2);text-transform:uppercase;margin-bottom:.4rem;
+}
+.section-alt{background:#eef3f8}
+
+/* Filter */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem;margin-bottom:1.6rem;box-shadow:var(--shadow);
+}
+.search-box{display:flex;gap:.5rem;flex:1 1 260px}
+.search-box input{
+  flex:1;min-width:0;padding:.6rem .85rem;border:1px solid var(--line);
+  border-radius:9px;font-size:.95rem;color:var(--ink);background:#fbfdff;
+}
+.search-box input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(28,93,140,.15)}
+.search-box button{
+  padding:.6rem 1.1rem;border:0;border-radius:9px;background:var(--brand);color:#fff;
+  font-weight:700;font-size:.9rem;cursor:pointer;
+}
+.search-box button:hover{background:var(--brand-2)}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem}
+.tag{
+  background:#f0f5fa;border:1px solid var(--line);color:var(--ink-2);
+  padding:.35rem .85rem;border-radius:999px;font-size:.85rem;cursor:pointer;
+  transition:background .15s,color .15s,border-color .15s;
+}
+.tag:hover{border-color:var(--brand-2);color:var(--brand)}
+.tag[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* Cards grid */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(auto-fit,minmax(265px,1fr))}
+.grid-2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-4px);box-shadow:0 14px 30px rgba(18,48,74,.14);
+  border-color:#c6d9e8;
+}
+.card-thumb{position:relative;aspect-ratio:16/9;background:#dde7f0;overflow:hidden}
+.card-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+.card:hover .card-thumb img{transform:scale(1.06)}
+.card-tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(18,48,74,.86);color:#fff;
+  font-size:.76rem;padding:.18rem .6rem;border-radius:999px;letter-spacing:.5px;
+}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin-bottom:.45rem;font-size:1.05rem}
+.card-body h3 a{color:var(--brand)}
+.card-body p{font-size:.92rem;margin-bottom:.85rem}
+.card-meta{
+  margin-top:auto;display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.82rem;color:#7b8a99;padding-top:.6rem;border-top:1px dashed var(--line);
+}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.3rem;background:#f4f8fc;border:1px solid var(--line);
+  color:var(--ink-2);border-radius:999px;padding:.28rem .7rem;font-size:.8rem;cursor:pointer;
+  transition:background .15s,color .15s,border-color .15s;
+}
+.icon-btn:hover{background:var(--accent-soft);border-color:var(--accent);color:#a85f11}
+.icon-btn.active{background:var(--accent);border-color:var(--accent);color:#fff}
+.icon-btn.liked{background:#c2410c;border-color:#c2410c;color:#fff}
+.empty-hint{
+  grid-column:1/-1;text-align:center;color:var(--ink-2);background:#fff;
+  border:1px dashed var(--line);border-radius:var(--radius);padding:2rem 1rem;font-size:.95rem;
+}
+
+/* Guide */
+.guide-list{display:grid;gap:1.4rem}
+.guide-item{
+  background:var(--card);border:1px solid var(--line);border-left:4px solid var(--brand-2);
+  border-radius:12px;padding:1.1rem 1.2rem;
+}
+.guide-item h3{color:var(--brand);margin-bottom:.4rem}
+.guide-item p:last-child{margin-bottom:0}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem;margin-top:.5rem}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1rem;text-align:center;box-shadow:var(--shadow);
+}
+.stat strong{display:block;font-size:1.7rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-2)}
+
+/* Join / subscribe */
+.join-box{
+  background:linear-gradient(150deg,#12304a,#1c5d8c);
+  color:#fff;border-radius:18px;padding:2rem 1.6rem;display:grid;
+  grid-template-columns:1.1fr .9fr;gap:1.8rem;align-items:center;
+}
+.join-box h2{color:#fff}
+.join-box p{color:#d6e6f2}
+.join-form{display:flex;flex-wrap:wrap;gap:.6rem}
+.join-form input{
+  flex:1 1 180px;min-width:0;padding:.7rem .9rem;border-radius:10px;border:0;
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.form-msg{font-size:.86rem;color:#ffe0bd;min-height:1.3em;margin:.6rem 0 0;flex-basis:100%}
+
+/* FAQ */
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.75rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:.95rem 1.1rem;
+  font-size:1rem;font-weight:700;color:var(--brand);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q::after{content:"+";font-size:1.3rem;color:var(--accent);line-height:1}
+.faq-item.open .faq-q::after{content:"−"}
+.faq-a{padding:0 1.1rem;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease}
+.faq-item.open .faq-a{max-height:340px;padding:0 1.1rem 1rem}
+.faq-a p{margin:0;font-size:.94rem}
+
+/* Footer */
+.site-footer{background:#0d2436;color:#b9cbdb;padding:2.6rem 0 1.4rem;font-size:.92rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+.site-footer a{color:#b9cbdb}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#8ba4ba;font-size:.85rem;
+}
+
+/* Modal / toast */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(10,24,36,.6);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:100;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.5rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:88vh;overflow:auto;
+}
+.modal h3{color:var(--brand)}
+.modal p{font-size:.94rem}
+.modal-close{
+  float:right;background:#eef3f8;border:0;border-radius:8px;width:32px;height:32px;
+  cursor:pointer;font-size:1.1rem;color:var(--ink-2);
+}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand);color:#fff;padding:.7rem 1.2rem;border-radius:10px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;
+  box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+.back-top{
+  position:fixed;right:1rem;bottom:1.2rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(18,48,74,.35);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:90;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--brand-2);transform:translateY(-3px)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .join-box{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:64px;background:#fff;
+    border-bottom:1px solid var(--line);padding:0 1.1rem;
+    max-height:0;overflow:hidden;transition:max-height .28s ease;
+  }
+  .main-nav.open{max-height:340px;padding:.6rem 1.1rem 1rem}
+  .main-nav ul{flex-direction:column;gap:.2rem}
+  .main-nav a{display:block;padding:.6rem 0;border-bottom:1px solid var(--line)}
+  section{padding:2.3rem 0}
+  .hero{padding:2.4rem 0 2.8rem}
+}
+@media (max-width:520px){
+  body{font-size:.96rem}
+  .footer-grid{grid-template-columns:1fr}
+  .btn{width:100%;text-align:center}
+  .hero-cta{flex-direction:column}
+  .toolbar{padding:.8rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo"><span class="logo-mark" aria-hidden="true">阅</span>免费短篇小说网站在线阅读</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#featured">精选书单</a></li>
+        <li><a href="#reading-guide">阅读指南</a></li>
+        <li><a href="#collections">分类书架</a></li>
+        <li><a href="#stories">今日更新</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入书友会</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <h1 id="heroTitle">免费短篇小说网站在线阅读</h1>
+        <p class="lead">阅言短篇书库把一整个午后的阅读量，压缩进一杯茶的工夫。这里没有冗长的铺垫，也没有注册墙与弹窗广告，打开即读，读完即止。都市、悬疑、言情、科幻、现实题材每日更新，手机与电脑自动适配，随时续上你的下一篇短篇故事。</p>
+        <ul class="hero-badges">
+          <li>无需注册登录</li>
+          <li>无弹窗广告</li>
+          <li>单篇 20 分钟读完</li>
+          <li>PC / 平板 / 手机自适应</li>
+        </ul>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#featured">立即挑选今日短篇</a>
+          <a class="btn btn-ghost" href="#reading-guide">了解阅读方式</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="本站阅读特点">
+        <h2>为什么读者愿意留下来</h2>
+        <ul>
+          <li>每篇 2000–8000 字，通勤路上刚好看完</li>
+          <li>分类清晰，按情绪找故事只需两步</li>
+          <li>正文排版优化行距，长时间阅读不累眼</li>
+          <li>收藏、点赞、分享一站完成</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Featured -->
+  <section id="featured" aria-labelledby="featuredTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Editor's Picks</span>
+        <h2 id="featuredTitle">今日精选：值得读完的短篇故事</h2>
+        <p>编辑部每天从新上架的作品中挑出六篇，兼顾题材差异与阅读节奏。你可以用下方搜索框直接过滤标题与简介，也可以点击标签快速切换偏好。收藏与点赞会即时记录在当前页面，方便你规划下一次阅读。</p>
+      </div>
+
+      <div class="toolbar" role="search">
+        <div class="search-box">
+          <label class="sr-only" for="searchInput" style="position:absolute;left:-9999px">搜索短篇小说</label>
+          <input id="searchInput" type="search" placeholder="搜索标题、作者或关键词，如：悬疑" autocomplete="off">
+          <button type="button" id="searchBtn">筛选</button>
+        </div>
+        <div class="tags" id="tagBar" role="group" aria-label="标签筛选">
+          <button class="tag" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="tag" data-tag="都市" aria-pressed="false">都市</button>
+          <button class="tag" data-tag="悬疑" aria-pressed="false">悬疑</button>
+          <button class="tag" data-tag="言情" aria-pressed="false">言情</button>
+          <button class="tag" data-tag="科幻" aria-pressed="false">科幻</button>
+          <button class="tag" data-tag="现实" aria-pressed="false">现实</button>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="cardGrid">
+
+        <article class="card" data-tags="都市" data-title="城市末班地铁上的一杯热豆浆" data-author="林见白">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=800&q=70" alt="夜晚城市地铁站台灯光下的通勤人群，短篇都市小说场景" loading="lazy">
+            <span class="card-tag">都市</span>
+          </div>
+          <div class="card-body">
+            <h3>城市末班地铁上的一杯热豆浆</h3>
+            <p>加班到深夜的年轻人捡到一个无人认领的保温杯，由此牵出一段陌生人之间关于善意的短篇故事。适合在通勤路上读完，全文约 3200 字。</p>
+            <div class="card-meta">
+              <span>林见白</span>
+              <span>· 18 分钟</span>
+              <button class="icon-btn like-btn" data-count="126">赞 126</button>
+              <button class="icon-btn fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="悬疑" data-title="老楼第七层的敲墙声" data-author="沈砚">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=70" alt="昏暗走廊尽头的老式楼房门口，悬疑短篇小说氛围图" loading="lazy">
+            <span class="card-tag">悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>老楼第七层的敲墙声</h3>
+            <p>新租客每晚听见规律的三声敲击，调查后却发现问题指向自己。一篇克制而紧凑的短篇悬疑故事，结局留给读者重新数一遍时间。</p>
+            <div class="card-meta">
+              <span>沈砚</span>
+              <span>· 22 分钟</span>
+              <button class="icon-btn like-btn" data-count="204">赞 204</button>
+              <button class="icon-btn fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="言情" data-title="把夏天的橘子寄给冬天" data-author="苏晚舟">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=800&q=70" alt="窗边摆放的橘子与手写信纸，言情短篇故事配图" loading="lazy">
+            <span class="card-tag">言情</span>
+          </div>
+          <div class="card-body">
+            <h3>把夏天的橘子寄给冬天</h3>
+            <p>一场跨越两地的毕业约定，用十二封手写信串起三年时光。温柔、缓慢、后劲很长的一篇短篇言情故事，在线免费阅读无需登录。</p>
+            <div class="card-meta">
+              <span>苏晚舟</span>
+              <span>· 25 分钟</span>
+              <button class="icon-btn like-btn" data-count="175">赞 175</button>
+              <button class="icon-btn fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="科幻" data-title="第七台二手记忆回收机" data-author="周允">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=70" alt="地球边缘的夜间城市灯光，科幻短篇小说封面图" loading="lazy">
+            <span class="card-tag">科幻</span>
+          </div>
+          <div class="card-body">
+            <h3>第七台二手记忆回收机</h3>
+            <p>当记忆可以被回收再利用，一个维修工在旧机器里找回自己遗忘的童年。设定不复杂，情绪却很直接，适合第一次接触短篇科幻的读者。</p>
+            <div class="card-meta">
+              <span>周允</span>
+              <span>· 26 分钟</span>
+              <button class="icon-btn like-btn" data-count="153">赞 153</button>
+              <button class="icon-btn fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="现实 都市" data-title="菜市场最晚收摊的那个摊位" data-author="叶知秋">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=70" alt="清晨菜市场里摆放整齐的蔬菜摊，现实题材短篇小说配图" loading="lazy">
+            <span class="card-tag">现实</span>
+          </div>
+          <div class="card-body">
+            <h3>菜市场最晚收摊的那个摊位</h3>
+            <p>一位母亲用二十年时间把摊位传给女儿，故事写在讨价还价与雨伞之间。贴近生活的短篇故事，读来有烟火气，也有一点心酸。</p>
+            <div class="card-meta">
+              <span>叶知秋</span>
+              <span>· 20 分钟</span>
+              <button class="icon-btn like-btn" data-count="98">赞 98</button>
+              <button class="icon-btn fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="悬疑 言情" data-title="雨夜书店的第十六位读者" data-author="顾青禾">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=800&q=70" alt="雨夜书架间的暖色灯光，悬疑言情短篇小说场景" loading="lazy">
+            <span class="card-tag">悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>雨夜书店的第十六位读者</h3>
+            <p>书店老板记录每位常客的借阅习惯，直到出现一个从不还书却总来还伞的人。轻悬疑包裹的短篇故事，适合喜欢慢节奏推理的读者。</p>
+            <div class="card-meta">
+              <span>顾青禾</span>
+              <span>· 24 分钟</span>
+              <button class="icon-btn like-btn" data-count="142">赞 142</button>
+              <button class="icon-btn fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty-hint" id="emptyHint" hidden>没有匹配的短篇故事，换个关键词试试，比如“悬疑”“言情”或作者名。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reading guide -->
+  <section id="reading-guide" class="section-alt" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Reading Guide</span>
+        <h2 id="guideTitle">如何在免费短篇小说网站在线阅读更顺手</h2>
+        <p>短篇阅读和长篇追更的节奏不同：你需要的不是书架，而是一条清晰的入口。下面四条经验来自本站常驻读者的反馈，帮助你把十分钟、二十分钟的碎片时间用在真正想读的故事上。</p>
+      </div>
+      <div class="guide-list">
+        <article class="guide-item">
+          <h3>按情绪选，而不是按篇幅选</h3>
+          <p>短篇故事的情绪密度高，读完之后留下的往往是一句话或一个画面。想放松时挑都市与生活流，想被刺激时挑悬疑与反转，想安静地理解别人时挑现实题材。本站的分类标签就按这条思路划分，读者可以先看标签再看标题，命中率比随机翻页高得多。</p>
+        </article>
+        <article class="guide-item">
+          <h3>善用关键词搜索与标签叠加</h3>
+          <p>顶部工具栏支持输入作者名、标题片段或题材关键词进行即时过滤，例如输入“雨夜”就能定位氛围偏冷的故事。标签筛选与搜索框可以同时使用，两者取交集，能快速缩小范围。筛选结果会即时更新，无需刷新页面。</p>
+        </article>
+        <article class="guide-item">
+          <h3>把收藏当作待读清单</h3>
+          <p>看到感兴趣但暂时没空读的短篇，点一下卡片底部的收藏按钮即可标记，按钮会立即变色提示成功。全站正文支持键盘焦点导航，用 Tab 键即可在卡片与按钮之间移动，视障读者也能顺畅浏览。</p>
+        </article>
+        <article class="guide-item">
+          <h3>手机阅读的小设置建议</h3>
+          <p>移动端导航会自动折叠为菜单按钮，正文采用相对字号与宽松行距，单手上下滑动即可完成阅读。若在夜间阅读，建议开启系统深色模式以降低亮度反差；竖屏与横屏切换时版式会自动重排，不会出现横向滚动条。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Collections / stats -->
+  <section id="collections" aria-labelledby="collectionsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Collections</span>
+        <h2 id="collectionsTitle">按书架浏览：五个常驻分类</h2>
+        <p>书库按照题材与阅读时长做了双重整理。无论你是想在午休的十五分钟里读完一篇，还是愿意花半小时沉浸在一个完整故事里，都能在下面对应的书架找到入口。所有作品均可免费在线阅读，不需要充值或兑换任何码。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-body">
+            <h3>都市生活书架</h3>
+            <p>聚焦通勤、加班、合租、街角小店这些每天都会遇见的生活切面。故事不回避疲惫，但总留着一盏灯。</p>
+            <p><strong>代表作品：</strong>末班地铁上的豆浆、写字楼第十九层、便利店的第六个月</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>悬疑推理书架</h3>
+            <p>以日常异常为切口，用一两个反转完成叙事闭环。没有过度血腥的描写，重在心理推演与细节埋伏。</p>
+            <p><strong>代表作品：</strong>老楼第七层、雨夜书店、三个未接来电</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>言情与治愈书架</h3>
+            <p>讲述相遇、错过、重逢与和好。情绪温和，结尾大多明亮，适合睡前慢读，也适合送给刚认识的朋友。</p>
+            <p><strong>代表作品：</strong>把夏天的橘子寄给冬天、巷口修伞的人</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>科幻与奇想书架</h3>
+            <p>用轻设定讲清一个念头：如果时间可被买卖，如果记忆可以回收，如果城市开始沉默，我们怎么选择。</p>
+            <p><strong>代表作品：</strong>第七台二手记忆回收机、缓慢下坠的月亮</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>现实与乡土书架</h3>
+            <p>写家庭、写迁移、写老房子与人情往来。故事取材于真实生活经验，语言质朴，读完常让人想起故人。</p>
+            <p><strong>代表作品：</strong>菜市场最晚收摊的摊位、老屋的最后一盏灯</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>新人投稿专区</h3>
+            <p>每位新作者的首篇作品都会在此保留至少两周，供读者免费在线阅读与点评。喜欢某位新人的文风，记得收藏和点赞。</p>
+            <p><strong>本周新作：</strong>冰柜里的夏天、车站对面的修表铺</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="stats" aria-label="书库数据">
+        <div class="stat"><strong>3,860+</strong><span>已上架短篇故事</span></div>
+        <div class="stat"><strong>12</strong><span>每日更新篇数</span></div>
+        <div class="stat"><strong>21 万</strong><span>累计阅读人次</span></div>
+        <div class="stat"><strong>0</strong><span>阅读需付费项</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stories -->
+  <section id="stories" class="section-alt" aria-labelledby="storiesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Daily Updates</span>
+        <h2 id="storiesTitle">书库动态与短篇观察</h2>
+        <p>除了故事本身，我们也记录读者的阅读偏好与作者的创作手记。以下内容均与在线免费阅读短篇故事相关，帮助你判断哪一类短篇更值得打开。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="card-body">
+            <h3>短篇阅读时长正在变短，但完读率更高</h3>
+            <p>近三个月的站内统计显示，单篇阅读时长在 15 至 25 分钟之间的短篇故事，完读率明显高于 40 分钟以上的中篇。读者更愿意在地铁、午休、等餐的间隙里，一口气看完一个完整故事。因此我们建议作者把核心冲突放在开篇 600 字以内，让短篇在免费阅读场景中更有优势。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>悬疑与生活流依然是本周阅读量前二</h3>
+            <p>本周阅读量排名中，悬疑推理占比三成，都市生活流占比两成七，言情治愈类紧随其后。值得注意的是，带有明确时间线的短篇更容易被收藏，例如“一个夏夜”“最后三班地铁”，读者愿意把它们留到周末整段读完。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>作者手记：好结尾是一次及时收手</h3>
+            <p>多位常驻作者提到，短篇故事最容易犯的毛病是结尾解释太多。把原因交给读者推断，把余韵留在最后一句动作描写里，作品的生命力会长得多。这也是本站免费短篇小说网站在线阅读专区的编辑建议。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>移动端阅读体验的三次优化</h3>
+            <p>2026 年下半年，我们对移动端正文做了三次排版调整：加大段间距、限制单行长度、切换屏幕时重排。目标只有一个——让你在手机上免费在线阅读短篇故事时，眼睛和手指都不需要额外费力。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于免费短篇小说网站在线阅读的常见问题</h2>
+        <p>点击问题即可展开答案。以下内容覆盖账号、版权、更新频率与阅读方式等读者最关心的话题。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">在线阅读真的免费吗，需要注册账号吗？</button>
+          <div class="faq-a"><p>是的。本站所有短篇故事均可直接阅读，不需要注册账号，也不需要付费解锁章节。你可以把它当作一个随时可用的在线书库，打开页面即进入阅读状态。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">短篇小说多久更新一次？</button>
+          <div class="faq-a"><p>正常情况下每天上架 10 至 12 篇新作，覆盖都市、悬疑、言情、科幻与现实五个分类。每周五还会推出一次主题书单，把同类型的短篇集中呈现，方便一次读完。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏和点赞会保存在哪里？</button>
+          <div class="faq-a"><p>点赞与收藏的状态记录在当前浏览器会话中，刷新后可以重新标记。这样做是为了避免收集个人信息，也让首次访问的读者不被登录流程打断。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何在手机上获得更好的阅读体验？</button>
+          <div class="faq-a"><p>页面已针对宽度 768 像素以下的设备优化，导航会自动折叠，正文采用流式布局。建议使用浏览器自带的“阅读模式”或调整系统字号，夜间可开启深色模式。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">作者可以投稿自己的短篇故事吗？</button>
+          <div class="faq-a"><p>可以。点击下方“投稿入口”即可查看投稿说明，字数建议在 2000 至 8000 字之间，题材不限。审稿周期约五个工作日，通过后会在新人投稿专区展示，并为作者保留署名。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Join -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="join-box">
+        <div>
+          <h2 id="joinTitle">加入书友会，收到每周短篇精选</h2>
+          <p>每周五发送一封邮件，只包含三个值得一读的短篇故事与一段编辑短评，不推送广告，随时可退订。也欢迎你通过投稿入口把作品投递给我们，在免费短篇小说网站在线阅读专区获得第一批读者。</p>
+          <p style="margin-top:1rem">
+            <button type="button" class="btn btn-primary" id="submitOpen">打开投稿入口</button>
+            <button type="button" class="btn btn-ghost" id="shareBtn">分享本页给书友</button>
+          </p>
+        </div>
+        <form class="join-form" id="joinForm" aria-label="订阅书友会邮件">
+          <label for="emailInput" style="position:absolute;left:-9999px">邮箱地址</label>
+          <input id="emailInput" type="email" placeholder="输入你的邮箱地址" required>
+          <button type="submit" class="btn btn-primary">免费订阅</button>
+          <p class="form-msg" id="formMsg" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>阅言短篇书库</h3>
+        <p style="color:#a8bccd">免费短篇小说网站在线阅读平台，收录都市、悬疑、言情、科幻与现实题材短篇故事，坚持无注册、无弹窗、无付费章节的阅读方式。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#featured">今日精选书单</a></li>
+          <li><a href="#reading-guide">阅读指南</a></li>
+          <li><a href="#collections">分类书架</a></li>
+          <li><a href="#stories">书库动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门标签</h3>
+        <ul>
+          <li><a href="#featured">短篇悬疑故事</a></li>
+          <li><a href="#featured">都市生活短篇</a></li>
+          <li><a href="#featured">治愈言情短篇</a></li>
+          <li><a href="#featured">免费在线阅读</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>读者服务</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">投稿入口</a></li>
+          <li><button type="button" class="icon-btn" id="copyLink">复制本页链接</button></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 阅言短篇书库 · 免费短篇小说网站在线阅读</span>
+      <span>内容更新时间：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">投稿入口</h3>
+    <p>欢迎把原创短篇故事投递到阅言短篇书库。投稿前请确认：</p>
+    <ul>
+      <li>字数在 2000 至 8000 字之间，完整成篇；</li>
+      <li>题材不限，优先考虑都市、悬疑、言情、科幻与现实题材；</li>
+      <li>作品须为原创，未在其他付费平台独家签约；</li>
+      <li>投稿名称注册后可在新人投稿专区获得署名展示。</li>
+    </ul>
+    <p>投稿邮箱：<strong>submission@yueyan-duanpian.example</strong>，审稿周期约五个工作日。</p>
+    <button type="button" class="btn btn-primary" id="modalOk">我已了解</button>
+  </div>
+</div>
+
+<button class="back-top" id="backTop" aria-label="回到顶部" title="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* Filter: search + tags */
+  var grid = document.getElementById('cardGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var emptyHint = document.getElementById('emptyHint');
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var tagBar = document.getElementById('tagBar');
+  var activeTag = '全部';
+
+  function applyFilters(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').split(/\s+/);
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var author = (card.getAttribute('data-author') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchTag = activeTag === '全部' || tags.indexOf(activeTag) !== -1;
+      var matchQuery = !q || title.indexOf(q) !== -1 || author.indexOf(q) !== -1 || text.indexOf(q) !== -1;
+      var show = matchTag && matchQuery;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    emptyHint.hidden = shown !== 0;
+  }
+
+  searchBtn.addEventListener('click', function(){
+    applyFilters();
+    var q = searchInput.value.trim();
+    showToast(q ? '已按“' + q + '”筛选，结果 ' + cards.filter(function(c){return c.style.display !== 'none';}).length + ' 篇' : '已显示全部短篇故事');
+  });
+  searchInput.addEventListener('input', applyFilters);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilters(); }
+  });
+
+  tagBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag');
+    if(!btn) return;
+    activeTag = btn.getAttribute('data-tag');
+    Array.prototype.forEach.call(tagBar.querySelectorAll('.tag'), function(t){
+      t.setAttribute('aria-pressed', t === btn ? 'true' : 'false');
+    });
+    applyFilters();
+    showToast('已切换到「' + activeTag + '」书架');
+  });
+
+  /* Like & favorite */
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var base = parseInt(likeBtn.getAttribute('data-count'), 10);
+      if(likeBtn.classList.contains('liked')){
+        likeBtn.classList.remove('liked');
+        likeBtn.textContent = '赞 ' + (base);
+      } else {
+        likeBtn.classList.add('liked');
+        likeBtn.textContent = '已赞 ' + (base + 1);
+        showToast('感谢点赞，这篇短篇故事已记入热门');
+      }
+      return;
+    }
+    var favBtn = e.target.closest('.fav-btn');
+    if(favBtn){
+      var on = favBtn.getAttribute('aria-pressed') === 'true';
+      favBtn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      favBtn.classList.toggle('active', !on);
+      favBtn.textContent = on ? '收藏' : '已收藏';
+      showToast(on ? '已取消收藏' : '已加入待读清单');
+    }
+  });
+
+  /* FAQ accordion */
+  var faqList = document.getElementById('faqList');
+  faqList.addEventListener('click', function(e){
+    var btn = e.target.closest('.faq-q');
+    if(!btn) return;
+    var item = btn.parentElement;
+    var open = item.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  /* Copy link */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，去分享给书友吧');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制，去分享给书友吧'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  }
+  document.getElementById('copyLink').addEventListener('click', copyLink);
+
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({
+        title: '免费短篇小说网站在线阅读',
+        text: '这个短篇书库无需注册、无弹窗，都市悬疑言情都能读。',
+        url: window.location.href
+      }).catch(function(){ copyLink(); });
+    } else {
+      copyLink();
+    }
+  });
+
+  /* Join form */
+  document.getElementById('joinForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('emailInput').value.trim();
+    var msg = document.getElementById('formMsg');
+    if(!email || email.indexOf('@') === -1){
+      msg.textContent = '请输入有效的邮箱地址。';
+      return;
+    }
+    msg.textContent = '订阅成功，每周五的短篇精选会发送到 ' + email + '。';
+    document.getElementById('emailInput').value = '';
+    showToast('订阅成功，欢迎加入书友会');
+  });
+
+  /* Submit modal */
+  var modal = document.getElementById('submitModal');
+  function openModal(){ modal.classList.add('show'); document.getElementById('modalClose').focus(); }
+  function closeModal(){ modal.classList.remove('show'); }
+  document.getElementById('submitOpen').addEventListener('click', openModal);
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  document.getElementById('modalOk').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* Back to top */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
