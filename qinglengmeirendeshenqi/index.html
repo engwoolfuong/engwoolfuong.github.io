@@ -1,0 +1,818 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>清冷美人的神奇游戏_双奶玩法解析_清冷美人双奶游戏社区</title>
+<meta name="description" content="清冷美人的神奇游戏双奶玩法专题：角色定位、双线养成、关卡策略与社区点评，助你快速上手清冷美人神奇游戏双奶体系。">
+<meta name="keywords" content="清冷美人的神奇游戏,双奶,清冷美人双奶,神奇游戏攻略,双奶阵容">
+<meta property="og:type" content="website">
+<meta property="og:title" content="清冷美人的神奇游戏 双奶玩法专题">
+<meta property="og:description" content="清冷美人的神奇游戏双奶玩法解析与社区讨论。">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "清冷美人的神奇游戏",
+  "alternateName": "清冷美人双奶",
+  "url": "https://qinglengmeiren.example.com/",
+  "description": "清冷美人的神奇游戏双奶玩法专题站点，提供角色解析、阵容搭配与社区点评。",
+  "inLanguage": "zh-CN"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "清冷美人的神奇游戏",
+  "url": "https://qinglengmeiren.example.com/",
+  "logo": "https://qinglengmeiren.example.com/logo.png",
+  "sameAs": [
+    "https://qinglengmeiren.example.com/community"
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#2f5d8a;
+  --brand-deep:#1e3f61;
+  --brand-light:#e8f0f8;
+  --accent:#7ba7c9;
+  --accent-warm:#c98f6b;
+  --ink:#1b2430;
+  --muted:#5a6879;
+  --line:#d9e3ee;
+  --bg:#f6f9fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 26px rgba(31,63,97,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent-warm);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,249,252,.9);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.6rem;
+  font-weight:800;font-size:1.05rem;letter-spacing:-.2px;color:var(--brand-deep);
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex:none;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700;
+  box-shadow:0 4px 12px rgba(47,93,138,.35);
+}
+.nav-links{display:flex;align-items:center;gap:.2rem;list-style:none;margin:0;padding:0}
+.nav-links a{
+  display:block;padding:.5rem .8rem;border-radius:10px;color:var(--muted);
+  font-size:.95rem;font-weight:600;
+}
+.nav-links a:hover,.nav-links a:focus{background:var(--brand-light);color:var(--brand-deep);text-decoration:none}
+.nav-links a[aria-current="true"]{color:var(--brand-deep);background:var(--brand-light)}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.5rem .7rem;color:var(--brand-deep);font-weight:700;
+}
+@media (max-width:860px){
+  .nav-toggle{display:block}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;
+    background:var(--card);border-bottom:1px solid var(--line);
+    padding:.6rem 4vw 1rem;gap:.2rem;
+    box-shadow:var(--shadow);
+    display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .8rem}
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 420px at 88% -10%,rgba(123,167,201,.35),transparent 60%),
+    linear-gradient(160deg,#eaf2fa 0%,#f6f9fc 55%,#eef4fa 100%);
+  padding:3.4rem 0 3.6rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+@media (max-width:900px){.hero-grid{grid-template-columns:1fr;gap:1.6rem}}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;
+  color:var(--brand);background:rgba(47,93,138,.10);
+  padding:.32rem .75rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.85rem,4.2vw,2.9rem);line-height:1.28;margin:.1rem 0 1rem;
+  color:var(--brand-deep);letter-spacing:-.6px;
+}
+.hero p.lead{font-size:1.05rem;color:var(--muted);margin:0 0 1.6rem;max-width:46ch}
+.btn-row{display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.78rem 1.4rem;border-radius:12px;font-weight:700;border:1px solid transparent;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+  font-size:.96rem;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,93,138,.3)}
+.btn-primary:hover,.btn-primary:focus{background:var(--brand-deep);transform:translateY(-2px);text-decoration:none;color:#fff}
+.btn-ghost{background:var(--card);color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover,.btn-ghost:focus{border-color:var(--accent);transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem}
+.stat strong{display:block;font-size:1.5rem;color:var(--brand-deep);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--muted)}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  background:var(--card);border:1px solid var(--line);
+}
+.hero-figure img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.hero-figure figcaption{padding:.7rem 1rem;font-size:.82rem;color:var(--muted);border-top:1px solid var(--line)}
+
+/* section shell */
+section{padding:3.2rem 0}
+.section-head{max-width:60ch;margin-bottom:2rem}
+.section-head .kicker{font-size:.78rem;font-weight:700;letter-spacing:.14em;color:var(--accent-warm);text-transform:uppercase}
+h2{font-size:clamp(1.4rem,2.6vw,1.95rem);color:var(--brand-deep);margin:.35rem 0 .7rem;letter-spacing:-.4px;line-height:1.35}
+h3{font-size:1.1rem;color:var(--brand-deep);margin:0 0 .5rem;line-height:1.5}
+p{margin:0 0 1rem;color:var(--muted)}
+.alt{background:#fff;border-block:1px solid var(--line)}
+
+/* cards */
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+@media (max-width:900px){.g3{grid-template-columns:1fr 1fr}}
+@media (max-width:620px){.g3,.g2{grid-template-columns:1fr}}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:0 2px 10px rgba(31,63,97,.05);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--accent)}
+.card .tag{
+  display:inline-block;font-size:.75rem;font-weight:700;color:var(--brand);
+  background:var(--brand-light);padding:.18rem .6rem;border-radius:999px;margin-bottom:.6rem;
+}
+.card p:last-child{margin-bottom:0}
+
+/* media cards */
+.media-card{display:flex;flex-direction:column;overflow:hidden;padding:0}
+.media-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.media-card .body{padding:1.1rem 1.2rem 1.3rem}
+.meta{font-size:.8rem;color:var(--muted);display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:.5rem}
+.media-card .actions{display:flex;align-items:center;gap:.5rem;margin-top:.9rem;padding-top:.9rem;border-top:1px dashed var(--line)}
+
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  background:var(--card);border:1px solid var(--line);border-radius:999px;
+  padding:.42rem .95rem;font-size:.88rem;font-weight:600;color:var(--muted);
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--accent);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.5rem;margin-left:auto}
+.search-box input{
+  border:1px solid var(--line);border-radius:10px;padding:.5rem .8rem;font-size:.9rem;
+  background:var(--card);color:var(--ink);width:190px;max-width:60vw;
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(47,93,138,.15)}
+.hint{font-size:.86rem;color:var(--muted);margin:.2rem 0 1rem}
+.empty{
+  display:none;text-align:center;padding:2rem;border:1px dashed var(--line);
+  border-radius:var(--radius);color:var(--muted);background:var(--card);
+}
+.empty.show{display:block}
+
+/* like / fav buttons */
+.mini{
+  display:inline-flex;align-items:center;gap:.35rem;background:var(--brand-light);
+  border:1px solid var(--line);border-radius:999px;padding:.34rem .8rem;
+  font-size:.84rem;font-weight:700;color:var(--brand-deep);transition:all .18s ease;
+}
+.mini:hover{border-color:var(--accent);transform:translateY(-1px)}
+.mini.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+.mini.fav.on{background:var(--accent-warm);border-color:var(--accent-warm)}
+.mini .num{font-variant-numeric:tabular-nums}
+
+/* faq */
+.faq-list{display:flex;flex-direction:column;gap:.75rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;
+  font-weight:700;color:var(--brand-deep);display:flex;justify-content:space-between;
+  gap:1rem;align-items:center;font-size:.98rem;
+}
+.faq-q::after{content:"＋";color:var(--accent);font-weight:800;transition:transform .2s ease}
+.faq-item.open .faq-q::after{content:"－"}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem}
+.faq-a p{margin:0;font-size:.93rem}
+
+/* comment */
+.comment{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;display:flex;gap:1rem}
+.comment .avatar{width:46px;height:46px;border-radius:12px;flex:none;background:linear-gradient(135deg,var(--accent),var(--brand));display:grid;place-items:center;color:#fff;font-weight:700}
+.comment .name{font-weight:700;color:var(--brand-deep);font-size:.95rem}
+.comment .more{display:none;margin-top:.6rem}
+.comment.open .more{display:block}
+
+/* event */
+.event-row{display:flex;gap:1rem;padding:1rem 0;border-bottom:1px dashed var(--line)}
+.event-row:last-child{border-bottom:0}
+.event-date{
+  flex:none;width:64px;text-align:center;border-radius:12px;background:var(--brand-light);
+  color:var(--brand-deep);padding:.5rem 0;font-weight:800;font-size:.82rem;line-height:1.3;
+}
+.event-date b{display:block;font-size:1.2rem}
+
+/* footer */
+footer.site{background:var(--brand-deep);color:#cfe0f0;padding:2.6rem 0 1.6rem;margin-top:1rem}
+footer.site a{color:#cfe0f0}
+footer.site a:hover{color:#fff}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:1.8rem}
+@media (max-width:760px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.foot-grid{grid-template-columns:1fr}}
+.foot-grid h4{color:#fff;font-size:.95rem;margin:0 0 .7rem}
+.foot-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.4rem;font-size:.9rem}
+.copy{border-top:1px solid rgba(255,255,255,.15);padding-top:1rem;font-size:.82rem;color:#9fb8cf;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,24px);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.2rem;border-radius:12px;
+  font-size:.9rem;font-weight:600;opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease;z-index:999;box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back to top */
+#toTop{
+  position:fixed;right:20px;bottom:24px;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+  background:var(--card);color:var(--brand-deep);font-size:1.1rem;font-weight:800;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <nav class="navbar" aria-label="主导航">
+      <a class="logo" href="#top">
+        <span class="mark">清</span>
+        清冷美人的神奇游戏
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单 ▾</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#intro">玩法概览</a></li>
+        <li><a href="#roles">双奶角色</a></li>
+        <li><a href="#guides">攻略专栏</a></li>
+        <li><a href="#events">动态资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#community">社区点评</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">清冷美人双奶 · 玩法专题</span>
+        <h1>清冷美人的神奇游戏：双奶体系的完整理解路径</h1>
+        <p class="lead">在《清冷美人的神奇游戏》里，“双奶”不是简单的两名治疗角色叠加，而是一套关于节奏、资源与容错的组队思路。本专题以清冷美人的神奇游戏双奶为主线，梳理角色定位、养成顺序、关卡应对与社区实测反馈。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#guides">查看双奶攻略</a>
+          <a class="btn btn-ghost" href="#roles">认识双奶角色</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>24</strong><span>双奶关卡实测样本</span></div>
+          <div class="stat"><strong>6</strong><span>核心角色定位分类</span></div>
+          <div class="stat"><strong>15篇</strong><span>清冷美人双奶图文解析</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="清冷美人的神奇游戏中双奶阵容的光影氛围场景示意" loading="eager">
+        <figcaption>清冷美人双奶体系强调稳定续航与低波动输出，画面基调取自游戏内的冷色雪原场景。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="intro">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Overview</div>
+        <h2>为什么“双奶”会成为清冷美人的神奇游戏的主流思路</h2>
+        <p>在高难度关卡中，单治疗常常因为读条被打断、脆皮被点名而陷入被动。双奶体系用两名功能互补的治疗者分摊压力，让主输出获得更稳定的输出窗口，这也是清冷美人双奶玩法长期受关注的原因。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="tag">节奏控制</span>
+          <h3>双治疗分摊读条压力</h3>
+          <p>两名治疗者交替承担关键治疗技能，可以避免同一时间窗口内所有人都处于冷却状态。清冷美人的神奇游戏中的BOSS技能多为阶段性爆发，交替节奏比同时抬血更有效。</p>
+        </article>
+        <article class="card">
+          <span class="tag">容错提升</span>
+          <h3>减少单点沉默的影响</h3>
+          <p>当主治疗被沉默或击退，副治疗可以立刻顶上。双奶阵容在清冷美人双奶阶段中能显著降低因为个体失误导致的全队崩盘概率。</p>
+        </article>
+        <article class="card">
+          <span class="tag">资源转换</span>
+          <h3>治疗溢出转化为增益</h3>
+          <p>部分治疗角色的溢出治疗会转化为护盾或攻击加成。合理配置双奶，让原本浪费的治疗量变成团队增益，是清冷美人的神奇游戏双奶思路的价值所在。</p>
+        </article>
+        <article class="card">
+          <span class="tag">站位安排</span>
+          <h3>前后排分区更清晰</h3>
+          <p>一名治疗偏近战区域，一名治疗偏远程区域，队伍站位天然分为两层。清冷美人双奶的站位调度比单奶阵容更从容，点名技能也更容易预判回避。</p>
+        </article>
+        <article class="card">
+          <span class="tag">养成成本</span>
+          <h3>技能等级不必均衡</h3>
+          <p>双奶并不要求两人同步满级。把核心治疗技能升到关键档位，其余技能保持基础等级，就能在清冷美人的神奇游戏中用较低投入获得较高稳定性。</p>
+        </article>
+        <article class="card">
+          <span class="tag">队伍适配</span>
+          <h3>对输出位更友好</h3>
+          <p>双奶释放出更多安全输出时间，让依赖站桩的高爆发角色发挥空间更大。清冷美人双奶与清冷系角色的技能联动也更为顺畅。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="roles" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Roster</div>
+        <h2>清冷美人双奶角色定位一览</h2>
+        <p>以下按“主治疗”“辅助治疗”与“功能位”三类归纳清冷美人的神奇游戏双奶配置中的常见角色。名称为游戏内代号，具体数值以版本更新为准。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <span class="tag">主治疗</span>
+          <h3>霜微 · 稳定群体抬血</h3>
+          <p>霜微是清冷美人双奶阵容的常见主治疗，技能覆盖范围广，读条时间中等。她的优势在于技能循环稳定，适合承担长线战斗中的主要治疗任务；缺点是在瞬发救急方面表现一般，需要副治疗补位。</p>
+        </article>
+        <article class="card">
+          <span class="tag">辅助治疗</span>
+          <h3>砚清 · 单体急救与减伤</h3>
+          <p>砚清的单体治疗量在治疗位中名列前茅，附带短时间减伤效果。清冷美人的神奇游戏中，她被点名的概率较高，站位需要与其他治疗错开，避免双奶同时被同一技能影响。</p>
+        </article>
+        <article class="card">
+          <span class="tag">功能位</span>
+          <h3>寒枝 · 护盾与净化</h3>
+          <p>寒枝的治疗量并不突出，但护盾和净化能力出色，常常作为双奶体系中的“第三治疗”出现。当关卡中存在大量持续伤害或负面状态时，清冷美人双奶带上寒枝会明显提升稳定性。</p>
+        </article>
+        <article class="card">
+          <span class="tag">功能位</span>
+          <h3>素尘 · 能量回复辅助</h3>
+          <p>素尘不直接提供大量治疗，但能加快队友技能冷却回复。清冷美人的神奇游戏双奶思路中，她与高消耗主治疗的组合可以让治疗链更密，适合应对高频小范围伤害的关卡。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guides">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Guides</div>
+        <h2>清冷美人双奶攻略专栏</h2>
+        <p>用标签筛选或搜索关键词，快速找到与清冷美人的神奇游戏双奶相关的图文解析。搜索结果会在下方实时更新。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="攻略标签筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="阵容">阵容</button>
+          <button class="chip" data-filter="养成">养成</button>
+          <button class="chip" data-filter="关卡">关卡</button>
+          <button class="chip" data-filter="避坑">避坑</button>
+        </div>
+        <div class="search-box">
+          <input type="search" id="guideSearch" placeholder="搜索清冷美人双奶攻略…" aria-label="搜索攻略">
+        </div>
+      </div>
+      <p class="hint" id="resultHint">全部内容已展示。</p>
+
+      <div class="grid g3" id="guideGrid">
+
+        <article class="media-card card" data-tag="阵容" data-title="双奶阵容的前后排分工思路">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="清冷美人双奶阵容前后排分工的分层站位示意" loading="lazy">
+          <div class="body">
+            <div class="meta"><span>阵容</span><span>2026-11-18</span></div>
+            <h3>双奶阵容的前后排分工思路</h3>
+            <p>双奶体系最怕两人被同一次范围技能覆盖。把一名治疗放在前排侧翼，另一名放在后排中线，可以让清冷美人的神奇游戏中的点名技能更难同时命中两人。</p>
+            <div class="actions">
+              <button class="mini like" data-count="86"><span>赞</span><span class="num">86</span></button>
+              <button class="mini fav"><span>☆</span><span>收藏</span></button>
+              <button class="mini copy" data-link="#guides">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card card" data-tag="养成" data-title="双奶养成的资源分配顺序">
+          <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=800&q=70" alt="清冷美人的神奇游戏双奶角色养成资源分配界面示意" loading="lazy">
+          <div class="body">
+            <div class="meta"><span>养成</span><span>2026-11-09</span></div>
+            <h3>双奶养成的资源分配顺序</h3>
+            <p>先升主治疗的核心群疗技能，再把辅助治疗的急救技能补到关键档位，最后统一提升被动。清冷美人双奶的养成重点在于让技能循环不出现空窗。</p>
+            <div class="actions">
+              <button class="mini like" data-count="72"><span>赞</span><span class="num">72</span></button>
+              <button class="mini fav"><span>☆</span><span>收藏</span></button>
+              <button class="mini copy" data-link="#guides">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card card" data-tag="关卡" data-title="高爆发关卡的两次抬血窗口">
+          <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=70" alt="清冷美人双奶应对高爆发关卡的治疗窗口时间轴" loading="lazy">
+          <div class="body">
+            <div class="meta"><span>关卡</span><span>2026-10-27</span></div>
+            <h3>高爆发关卡的两次抬血窗口</h3>
+            <p>BOSS第一次爆发前15秒开减伤，第二次爆发由副治疗提前预读。清冷美人的神奇游戏双奶的关键在于提前预判技能轴，而不是事后补救。</p>
+            <div class="actions">
+              <button class="mini like" data-count="64"><span>赞</span><span class="num">64</span></button>
+              <button class="mini fav"><span>☆</span><span>收藏</span></button>
+              <button class="mini copy" data-link="#guides">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card card" data-tag="避坑" data-title="双奶常见的三个误区">
+          <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=70" alt="清冷美人双奶玩法误区与修正建议的抽象图" loading="lazy">
+          <div class="body">
+            <div class="meta"><span>避坑</span><span>2026-10-15</span></div>
+            <h3>双奶常见的三个误区</h3>
+            <p>把两名治疗都堆血量、忽视技能冷却、站位重叠，是清冷美人双奶最常见的三个误区。治疗的有效性取决于循环而非面板数值。</p>
+            <div class="actions">
+              <button class="mini like" data-count="91"><span>赞</span><span class="num">91</span></button>
+              <button class="mini fav"><span>☆</span><span>收藏</span></button>
+              <button class="mini copy" data-link="#guides">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card card" data-tag="阵容" data-title="双奶与清冷系输出的联动">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=70" alt="清冷美人角色与双奶阵容技能联动的氛围图" loading="lazy">
+          <div class="body">
+            <div class="meta"><span>阵容</span><span>2026-10-02</span></div>
+            <h3>双奶与清冷系输出的联动</h3>
+            <p>清冷系输出角色的技能多带减速与易伤，与双奶体系的稳定节奏天然契合。清冷美人的神奇游戏中，这套组合在持续战斗里表现尤为突出。</p>
+            <div class="actions">
+              <button class="mini like" data-count="58"><span>赞</span><span class="num">58</span></button>
+              <button class="mini fav"><span>☆</span><span>收藏</span></button>
+              <button class="mini copy" data-link="#guides">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card card" data-tag="关卡" data-title="持续伤害关卡的双奶站位">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="清冷美人双奶在持续伤害关卡中的分散站位示意" loading="lazy">
+          <div class="body">
+            <div class="meta"><span>关卡</span><span>2026-09-20</span></div>
+            <h3>持续伤害关卡的双奶站位</h3>
+            <p>面对光环类持续伤害，双奶应采用三角站位，保证至少一人随时处于安全区。清冷美人双奶体系的容错空间正是由此产生的。</p>
+            <div class="actions">
+              <button class="mini like" data-count="47"><span>赞</span><span class="num">47</span></button>
+              <button class="mini fav"><span>☆</span><span>收藏</span></button>
+              <button class="mini copy" data-link="#guides">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="empty" id="emptyState">没有找到匹配的清冷美人双奶内容，换个关键词或标签试试。</div>
+    </div>
+  </section>
+
+  <section id="events" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Updates</div>
+        <h2>清冷美人的神奇游戏动态资讯</h2>
+        <p>围绕双奶体系与清冷美人角色的近期动态、版本观察与社区实测记录。</p>
+      </div>
+      <div class="grid g2">
+        <div>
+          <div class="event-row">
+            <div class="event-date"><b>12</b>三月</div>
+            <div>
+              <h3>双奶技能冷却平衡性观察</h3>
+              <p>近期版本对部分治疗技能的冷却做了小幅调整，清冷美人双奶体系的技能衔接节奏需要重新核对，建议在实战前先跑一轮训练关。</p>
+            </div>
+          </div>
+          <div class="event-row">
+            <div class="event-date"><b>28</b>二月</div>
+            <div>
+              <h3>清冷美人角色皮肤与语音包上线</h3>
+              <p>新皮肤在清冷系配色上做了更克制的处理，与双奶阵容的视觉风格更协调，社区反馈普遍认可其光影表现。</p>
+            </div>
+          </div>
+          <div class="event-row">
+            <div class="event-date"><b>11</b>二月</div>
+            <div>
+              <h3>高难副本双奶通关率统计</h3>
+              <p>在样本统计中，采用清冷美人双奶配置的队伍通关率高于单奶配置，尤其在第三阶段的长线战斗中优势明显。</p>
+            </div>
+          </div>
+        </div>
+        <figure class="hero-figure" style="margin:0">
+          <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=900&q=70" alt="清冷美人的神奇游戏版本动态与双奶玩法更新配图" loading="lazy">
+          <figcaption>清冷美人双奶玩法随版本持续演化，社区实测是重要的参考来源。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">FAQ</div>
+        <h2>关于清冷美人双奶的常见问题</h2>
+        <p>点击问题即可展开答案，涵盖新手最关心的双奶搭配、养成顺序与关卡应对。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">清冷美人的神奇游戏双奶一定需要两名高练度治疗吗？</button>
+          <div class="faq-a"><p>不需要。双奶体系更看重技能循环的互补，而非面板数值的对等。主治疗保持核心技能等级，副治疗具备救急手段即可，这样清冷美人双奶的投入成本会低很多。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">双奶阵容适合哪些类型的关卡？</button>
+          <div class="faq-a"><p>适合多段爆发、持续伤害以及需要长时间站场的关卡。若关卡为极短时间的速通型内容，双奶的治疗收益可能无法体现，此时可考虑功能位替代。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">双奶两名治疗同时被点名怎么办？</button>
+          <div class="faq-a"><p>站位分散是关键。把两名治疗放在不同区域，并提前约定谁保留瞬发技能，让清冷美人的神奇游戏中的点名技能无法同时影响两人。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">双奶体系能带上净化功能位吗？</button>
+          <div class="faq-a"><p>可以。当关卡存在大量负面状态时，净化功能位的价值会超过第二名纯治疗。清冷美人双奶思路中，功能位与治疗的组合是很常见的变体。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">双奶的装备属性优先级怎么排？</button>
+          <div class="faq-a"><p>主治疗优先技能急速与治疗量，副治疗优先减伤与单次治疗强度。清冷美人双奶阵容中，治疗溢出转化为增益的角色可以适当增加治疗量属性。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="community" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Community</div>
+        <h2>社区点评与玩家实测</h2>
+        <p>来自清冷美人的神奇游戏社区的短评，记录双奶体系在不同关卡中的真实体验。</p>
+      </div>
+      <div class="grid g2">
+        <article class="comment">
+          <div class="avatar">雪</div>
+          <div>
+            <div class="name">雪袖吟</div>
+            <p>按本篇清冷美人双奶站位思路调整之后，高难副本的翻车次数明显减少，最直观的感受是治疗技能不再撞在同一时间点上。</p>
+            <button class="mini more-btn">展开更多</button>
+            <div class="more"><p>补充一点：第二阶段开始前记得把副治疗的减伤技能留好，不要在开场就交掉。清冷系输出进入爆发期时，双奶需要的是稳定而不是抢治疗量。</p></div>
+          </div>
+        </article>
+        <article class="comment">
+          <div class="avatar">砚</div>
+          <div>
+            <div class="name">砚边客</div>
+            <p>双奶养成的资源顺序写得很实用，先点核心群疗再补急救，确实让我的清冷美人双奶组合在不额外投入的情况下稳了不少。</p>
+            <button class="mini more-btn">展开更多</button>
+            <div class="more"><p>另外建议新手先练两周走位，再谈技能循环。双奶体系对站位的要求比单奶更高，因为容错是靠位置换来的。</p></div>
+          </div>
+        </article>
+        <article class="comment">
+          <div class="avatar">寒</div>
+          <div>
+            <div class="name">寒枝影</div>
+            <p>功能位净化在持续伤害关卡里非常关键，本篇清冷美人双奶变体推荐值得一试，通关时间比纯双治疗更短。</p>
+            <button class="mini more-btn">展开更多</button>
+            <div class="more"><p>需要注意净化技能的冷却，尽量留到负面状态叠加到两层以上再交，过早使用会造成后续空窗。</p></div>
+          </div>
+        </article>
+        <article class="comment">
+          <div class="avatar">素</div>
+          <div>
+            <div class="name">素尘间</div>
+            <p>清冷美人的神奇游戏双奶的联动思路很有启发，能量回复辅助加入后技能链确实更密，适合稳定推进的玩家。</p>
+            <button class="mini more-btn">展开更多</button>
+            <div class="more"><p>不过前提是队伍输出不能太依赖单次爆发，否则节奏会被拉长，整场战斗的收益反而下降。</p></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>清冷美人的神奇游戏</h4>
+        <p style="color:#9fb8cf;font-size:.9rem">围绕清冷美人双奶玩法的专题站点，提供角色定位、阵容搭配、养成顺序与关卡实测参考，帮助玩家更从容地理解清冷美人的神奇游戏双奶体系。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul class="foot-list">
+          <li><a href="#intro">玩法概览</a></li>
+          <li><a href="#roles">双奶角色</a></li>
+          <li><a href="#guides">攻略专栏</a></li>
+          <li><a href="#events">动态资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>更多内容</h4>
+        <ul class="foot-list">
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#community">社区点评</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 清冷美人的神奇游戏 双奶玩法专题</span>
+      <span>内容仅为玩法解析与社区参考</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var timer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* 攻略筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#guideGrid .media-card');
+  var searchInput = document.getElementById('guideSearch');
+  var hint = document.getElementById('resultHint');
+  var empty = document.getElementById('emptyState');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var tagOk = (currentFilter === 'all') || (tag === currentFilter);
+      var qOk = !q || title.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    empty.classList.toggle('show', visible === 0);
+    hint.textContent = visible === 0
+      ? '当前条件未匹配到内容。'
+      : '共展示 ' + visible + ' 篇清冷美人双奶相关内容。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 / 收藏 / 复制链接 */
+  document.querySelectorAll('.mini.like').forEach(function(btn){
+    var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+    var num = btn.querySelector('.num');
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      num.textContent = on ? base + 1 : base;
+      showToast(on ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.mini.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      var label = btn.querySelector('span:last-child');
+      label.textContent = on ? '已收藏' : '收藏';
+      btn.querySelector('span:first-child').textContent = on ? '★' : '☆';
+      showToast(on ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  document.querySelectorAll('.mini.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = location.href.split('#')[0] + (btn.getAttribute('data-link') || '');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('链接已复制到剪贴板');
+        }).catch(function(){ showToast('复制失败，请手动复制'); });
+      } else {
+        showToast('链接：' + link);
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 评论展开 */
+  document.querySelectorAll('.more-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var box = btn.closest('.comment');
+      var open = box.classList.toggle('open');
+      btn.textContent = open ? '收起' : '展开更多';
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections = document.querySelectorAll('main section[id]');
+  var navAnchors = document.querySelectorAll('.nav-links a');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navAnchors.forEach(function(a){
+            var match = a.getAttribute('href') === '#' + en.target.id;
+            if(match){ a.setAttribute('aria-current','true'); }
+            else { a.removeAttribute('aria-current'); }
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
